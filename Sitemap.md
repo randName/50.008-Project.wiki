@@ -21,9 +21,7 @@
     └── /admin
         ├── /                     - admin interface (4, 5, 11)
         ├── /stock                - [POST] update inventory stock  (5) **
-        ├── new
-        │   ├── /item             - [POST] create new item         (4) **
-        │   └── /entity           - [POST] create new entity       (4) **
+        ├── /new                  - [POST] create new item         (4) **
         └── stats
             ├── /item             - [GET] most popular items     (11a) **
             ├── /creator          - [GET] most popular creators  (11b) ***
